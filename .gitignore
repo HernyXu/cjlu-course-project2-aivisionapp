@@ -1,0 +1,46 @@
+# IDE and VCS metadata
+.idea/
+.vscode/
+.svn/
+.workbuddy/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temp
+*.log
+*.tmp
+temp/
+.cache/
+
+# Java / Maven
+backend/**/target/
+*.class
+
+# Node / Vue
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Qt / C++ build outputs
+build/
+debug/
+release/
+Makefile
+Makefile.Debug
+Makefile.Release
+.qmake.stash
+.qtcreator/
+.qtc_clangd/
+*.o
+*.obj
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.user
+
+# Python cache
+__pycache__/
+*.pyc
